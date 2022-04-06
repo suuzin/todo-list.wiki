@@ -14,3 +14,8 @@
 
 ---
 
+### 시스템 구성도
+
+![image](https://user-images.githubusercontent.com/45479309/161908525-d7881b04-d0b0-4b2d-90dc-f5d9e591f274.png)
+
+
