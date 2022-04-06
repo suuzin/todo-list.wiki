@@ -2,13 +2,13 @@
 
 같이 해야할 목록
 
-- [ ] esLint & pritter 설정
-- [ ] babel & webpack 설정
-- [ ] HTML 마크업 진행
-- [ ] 기능 분리 논의
+- [x] esLint & pritter 설정
+- [x] babel & webpack 설정
+- [x] HTML 마크업 진행
+- [x] 기능 분리 논의
   - ADD ? 어떻게 할건지..
   - Remove ? 등등
-- [ ] 폴더 분리 (어떤 폴더들이 필요할지?)
+- [x] 폴더 분리 (어떤 폴더들이 필요할지?)
 
 기능별로 분리해서 맡을 목록
 
