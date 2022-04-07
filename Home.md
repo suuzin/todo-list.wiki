@@ -15,8 +15,4 @@
 ---
 
 ### 시스템 구성도
-
-![ToDoList](https://user-images.githubusercontent.com/45479309/161908758-5835e1ad-9a8f-4fb4-88ee-1c33bf7d70df.jpg)
-
-
-
+![ToDoList (1)](https://user-images.githubusercontent.com/45479309/162140738-0778429c-fd3f-4f26-8eff-2566b5768cf9.jpg)
